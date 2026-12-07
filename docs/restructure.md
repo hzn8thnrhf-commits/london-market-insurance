@@ -87,7 +87,7 @@ Each chapter is tagged with the teams it helps you talk to: **UW** underwriters,
 1.3 **The MGA business model.** Underwriting without a balance sheet; commission and fixed costs; why the MGA's interests and the carriers' differ; how they are aligned. *FP&A, CAP.*
 
 ### Part 2. Underwriting: talking to underwriters
-2.1 **Classes of business.** A profile of each class the MGA writes: what is covered, the rating basis, what drives losses, how long claims take, how exposure is controlled, market conditions, a real loss, and the questions to ask. *UW, EM, C&R.* The reader's fifteen classes fall into six families, and the families explain most of the differences a finance partner sees:
+2.1 **Classes of business.** A profile of each class the MGA writes: what is covered, the rating basis, what drives losses, how long claims take, how exposure is controlled, market conditions, a real loss, and the questions to ask. *UW, EM, C&R.* The reader's fifteen classes fall into seven families, and the families explain most of the differences a finance partner sees:
 
 | Family | Classes | What drives losses | How exposure is controlled | How long claims take | Finance watch-points |
 |---|---|---|---|---|---|
@@ -95,8 +95,9 @@ Each chapter is tagged with the teams it helps you talk to: **UW** underwriters,
 | Engineering and energy | Construction; energy | Large single losses; windstorm for offshore energy | Per-risk limits; catastrophe models for offshore | Medium | Construction policies run for the whole build, so premium is earned over years; a few losses decide the year |
 | Marine | Marine (cargo, hull, specie, liability, war) | Port and storage accumulations, collisions, large single losses | Port and zone accumulations; scenarios | Short for cargo, long for liability | Accumulation in ports is hard to see from bordereaux |
 | Aerospace | Aviation; space | Rare, very large losses; war; for space, launch and in-orbit failure | Per-risk and per-event limits; war aggregates | Hull short; liability long | Few risks and large lines: one loss can take the year's premium |
-| Political, violence and credit | Political risks; terror; credit and surety; structured products *(meaning to confirm with the reader)* | Wars, sanctions, government action, insolvencies, the credit cycle | Limits by country and obligor, not catastrophe models | Long, with recoveries after payment | Losses cluster when the economy turns; reserves net of recoveries need challenge |
+| Political, violence and credit | Political risks; terror; credit and surety | Wars, sanctions, government action, insolvencies, the credit cycle | Limits by country and obligor, not catastrophe models | Long, with recoveries after payment | Losses cluster when the economy turns; reserves net of recoveries need challenge |
 | Specialty | Contingency; product recall; cyber | Cancellation events; contamination; cyber attacks and outages | Event scenarios; aggregate limits; war and infrastructure exclusions | Short to medium | Systemic events (a pandemic, a cyber event that hits many insureds at once) break the usual independence assumption |
+| Alternative risk transfer | Structured products (multi-year and aggregate covers, loss portfolio transfers and adverse development covers, parametric, captive and fronting support) | The client's own losses running above plan; old reserves deteriorating; a parametric trigger being hit | An aggregate limit and loss caps per deal; counterparty collateral; parametric triggers checked against the catastrophe book | Depends on the structure: weeks for parametric, many years for reserve covers | Whether a deal transfers enough risk to count as insurance (otherwise deposit accounting); premium handed back through experience accounts; judged over the whole term and on a discounted basis |
 
 Real losses to use, each to be checked against a primary source before it goes in: the 2017 hurricanes (Harvey, Irma, Maria), Hurricane Ian (2022), Tianjin (2015), Beirut (2020), the Baltimore bridge collapse (2024), Deepwater Horizon (2010), aircraft stranded in Russia (2022), Covid-19 event cancellations (2020), NotPetya (2017), the CrowdStrike outage (2024), Piper Alpha and the excess-of-loss spiral (1988).
 2.2 **How an underwriter decides.** Line size and authority, terms, wordings and how they drive losses, rate and premium base, probable maximum loss. *UW, GOV.*
@@ -158,7 +159,7 @@ Tone: rigorous and precise, written for an experienced finance professional who 
 
 ## 5. The running case
 
-*As built:* the case is the reader’s own kind of MGA, called “your MGA”, not a fictional name. It writes the same fifteen classes in the six families above, and its panel is the same four sources of capacity: a company market with a right of first refusal (30% of premium in the models), Syndicate A and Syndicate B at Lloyd’s, and a Lloyd’s consortium. The panel is introduced in S.2 and returns where it matters:
+*As built:* the case is the reader’s own kind of MGA, called “your MGA”, not a fictional name. It writes the same fifteen classes in the seven families above, and its panel is the same four sources of capacity: a company market with a right of first refusal (30% of premium in the models), Syndicate A and Syndicate B at Lloyd’s, and a Lloyd’s consortium. The panel is introduced in S.2 and returns where it matters:
 
 1. Each carrier’s scenario limit and the model change that takes Syndicate B to 97% of its limit (3.2), and projecting usage through the year (3.3).
 2. The capital your book uses at each carrier, and the return it earns there (6.3).
@@ -223,7 +224,7 @@ The reader is an experienced finance professional (seven years, from investment 
 
 **Dropped:** banking comparisons for every concept, a companion Excel workbook, cutting the course to ten chapters, and a 90-day plan.
 
-**Open:** confirm what "structured products" means at the reader's MGA (the class card assumes credit and political risk cover for lenders).
+**Settled:** at the reader's MGA "structured products" means alternative risk transfer, separate from credit and surety. It has its own family (section 3, 2.1) and class card.
 
 ## 10. As built, December 2026
 

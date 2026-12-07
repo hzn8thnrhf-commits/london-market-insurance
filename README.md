@@ -6,7 +6,7 @@ A field guide to how an MGA works, team by team, for a finance business partner 
 
 The reader works in finance at an MGA and needs to hold their own with every team: underwriters, exposure management, capital and reserving, FP&A, underwriting governance, and the carriers and investors behind the capacity. So the course is arranged like the business, one part for each team you talk to, not like an exam syllabus. Each chapter is tagged with the teams it helps you talk to: **UW**, **EM**, **C&R**, **FP&A**, **GOV**, **CAP**, or all teams.
 
-The running case is your own kind of MGA: fifteen specialty classes in six families, and a panel of four carriers (a company market with a right of first refusal, Syndicates A and B at Lloyd’s, and a Lloyd’s consortium). Figures in the models are invented to teach; real cases are dated and sourced.
+The running case is your own kind of MGA: fifteen specialty classes in seven families, and a panel of four carriers (a company market with a right of first refusal, Syndicates A and B at Lloyd’s, and a Lloyd’s consortium). Figures in the models are invented to teach; real cases are dated and sourced.
 
 ## What it covers
 
