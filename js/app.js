@@ -30,8 +30,9 @@
   /* a chapter's learning objectives become its opening step; answers stay keyed to the chapter's own steps */
   CH.forEach((c) => {
     if (!c.aims || c.steps[0].isAims) return;
-    c.steps.unshift({ isAims: true, h: "What you should take from this chapter", say: (c.lead ? c.lead + "\n\n" : "") + "By the end you should be able to:", scene: () => `<ol class="k-recap k-aims">${c.aims.map((t) => `<li>${fmt(t)}</li>`).join("")}</ol>` });
+    c.steps.unshift({ isAims: true, h: "What you should take from this chapter", say: (c.lead ? c.lead + "\n\n" : "") + "The list shows what you should be able to do by the end.", scene: () => `<ol class="k-recap k-aims">${c.aims.map((t) => `<li><span>${fmt(t)}</span></li>`).join("")}</ol>` });
   });
+  const SHORT = { START: "Start here" };
   const ansKey = (c, i) => `${c.id}:${i - (c.aims ? 1 : 0)}`;
   const view = (c, i) => Object.assign({}, vals(c), { $ans: S.ans[ansKey(c, i)], $done: S.ans[ansKey(c, i)] !== undefined, $goal: !!S.ans[ansKey(c, i) + "g"] });
   /* answer options are shown in a shuffled order that is stable for each step, so position never gives the answer away */
@@ -52,7 +53,7 @@
     const up = nextUp();
     const started = Object.keys(S.at).length > 0 || Object.keys(S.done).length > 0;
     const doneN = CH.filter((c) => S.done[c.id]).length;
-    const PARTS = { LM1: "London Market insurance essentials", LM2: "Principles and practices", LM3: "Underwriting principles", MGA: "Portfolio management for an MGA" };
+    const PARTS = { START: "How an MGA works: the field guide (pilot)", LM1: "London Market insurance essentials", LM2: "Principles and practices", LM3: "Underwriting principles", MGA: "Portfolio management for an MGA" };
     const row = (c) => {
       const at = S.at[c.id] || 0, done = !!S.done[c.id];
       const p = done ? 100 : Math.round((at / (c.steps.length - 1)) * 100);
@@ -68,14 +69,14 @@
       const cs = CH.filter((c) => c.part === p);
       if (!cs.length) return "";
       const d = cs.filter((c) => S.done[c.id]).length;
-      return `<section class="part"><h3><b>${p}</b><span>${PARTS[p]}</span><em>${d}/${cs.length}</em></h3>${cs.map(row).join("")}</section>`;
+      return `<section class="part"><h3><b>${SHORT[p] || p}</b><span>${PARTS[p]}</span><em>${d}/${cs.length}</em></h3>${cs.map(row).join("")}</section>`;
     }).join("");
     return `<div class="spread home">
       <header class="page cover"><div class="cover-in">
         <p class="eyebrow">London Market insurance</p>
         <h1>The Slip</h1>
-        <p class="lede">The LM1, LM2 and LM3 syllabuses, then an MGA’s portfolio. One idea per screen: you predict, then you see why.</p>
-        <a class="btn" href="#${up.id}">${started ? `Continue: ${esc(up.title)}` : "Start with LM1"}${icon("next")}</a>
+        <p class="lede">How an MGA and the London Market work, team by team. One idea per screen: you predict, then you see why.</p>
+        <a class="btn" href="#${up.id}">${started ? `Continue: ${esc(up.title)}` : "Start here"}${icon("next")}</a>
         <p class="cover-foot">${doneN} of ${CH.length} chapters done</p>
       </div></header>
       <main class="page list"><div class="list-in">
@@ -122,7 +123,7 @@
     const waiting = (st.ask && !v.$done) || (st.goal && !v.$goal);
     const hideSay = false;
     return `<div class="spread lesson">
-      <section class="page stage-page"><div class="stage-top"><span class="eyebrow">${c.part} · ${esc(c.title)}</span></div>
+      <section class="page stage-page"><div class="stage-top"><span class="eyebrow">${SHORT[c.part] || c.part} · ${esc(c.title)}</span></div>
         <div class="stage-wrap"><div class="stage" id="stage">${stageHTML(st, v)}</div>${liveHTML(st, v, "stage")}</div></section>
       <section class="page talk-page">
         <div class="prog" role="progressbar" aria-valuemin="1" aria-valuemax="${c.steps.length}" aria-valuenow="${i + 1}" aria-label="Step ${i + 1} of ${c.steps.length}">${c.steps.map((_, j) => `<i class="${j < i ? "past" : j === i ? "now" : ""}"></i>`).join("")}</div>

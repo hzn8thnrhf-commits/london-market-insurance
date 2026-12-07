@@ -76,8 +76,10 @@ The current course is arranged like a syllabus: in the order you would be examin
 
 Each chapter is tagged with the teams it helps you talk to: **UW** underwriters, **EM** exposure management, **C&R** capital and reserving, **FP&A**, **GOV** underwriting governance, **CAP** investors and capital providers.
 
-### Start here: how an MGA works, on one page
-An interactive map of the business: who the teams are, what each owns, what it needs from the others, and the six flows that connect them (risk, premium, claims, data, capital and decisions). Also the annual cycle (plan, capacity, underwriting, monitoring, results, profit commission, renewal) and the "five numbers everyone argues about": premium, loss ratio, costs, capital and return. Every later chapter links back to this map.
+### Start here: how an MGA works, and your panel *(piloted: two chapters built)*
+**S.1 How an MGA works.** An interactive map of the business: who the teams are, what each owns, what it needs from the others, and what flows between them (risk, money, data and decisions). Also the year month by month and the "five numbers everyone argues about": premium, loss ratio, costs, capital and return. Every later chapter links back to this map. *All teams.*
+
+**S.2 Your panel.** The four sources of capacity behind the binders: a company market with a right of first refusal on every risk, two Lloyd's syndicates and a Lloyd's consortium. How a consortium works and who acts for it; what first refusal means and the selection risk it creates for the rest of the panel; which carrier's limit stops the panel first; why separate binders give separate results and profit commission. *CAP, GOV, EM, FP&A.* Part 8.1 goes deeper (allocation rules, records, losing a carrier).
 
 ### Part 1. Foundations (what everyone in the room assumes you know)
 1.1 **Risk, insurance and the policy.** Pooling and volatility; indemnity, average, subrogation and contribution; fair presentation; conditions, warranties and exclusions. *All teams.*
@@ -85,7 +87,18 @@ An interactive map of the business: who the teams are, what each owns, what it n
 1.3 **The MGA business model.** Underwriting without a balance sheet; commission and fixed costs; why the MGA's interests and the carriers' differ; how they are aligned. *FP&A, CAP.*
 
 ### Part 2. Underwriting: talking to underwriters
-2.1 **Classes of business.** A profile of each class the MGA writes: what is covered, the rating basis, what drives losses, how long claims take, catastrophe exposure, market conditions, and the questions to ask. *UW, EM, C&R.*
+2.1 **Classes of business.** A profile of each class the MGA writes: what is covered, the rating basis, what drives losses, how long claims take, how exposure is controlled, market conditions, a real loss, and the questions to ask. *UW, EM, C&R.* The reader's fifteen classes fall into six families, and the families explain most of the differences a finance partner sees:
+
+| Family | Classes | What drives losses | How exposure is controlled | How long claims take | Finance watch-points |
+|---|---|---|---|---|---|
+| Property | D&F; property treaty reinsurance; retro and whole account | Natural catastrophe, plus large fires and explosions | Catastrophe models by peril and zone; realistic disaster scenarios | Mostly short, but catastrophe losses creep for years | Most renews at 1 January; treaty premium is an estimate adjusted later; retro can be hit by the same event several times over (the spiral) |
+| Engineering and energy | Construction; energy | Large single losses; windstorm for offshore energy | Per-risk limits; catastrophe models for offshore | Medium | Construction policies run for the whole build, so premium is earned over years; a few losses decide the year |
+| Marine | Marine (cargo, hull, specie, liability, war) | Port and storage accumulations, collisions, large single losses | Port and zone accumulations; scenarios | Short for cargo, long for liability | Accumulation in ports is hard to see from bordereaux |
+| Aerospace | Aviation; space | Rare, very large losses; war; for space, launch and in-orbit failure | Per-risk and per-event limits; war aggregates | Hull short; liability long | Few risks and large lines: one loss can take the year's premium |
+| Political, violence and credit | Political risks; terror; credit and surety; structured products *(meaning to confirm with the reader)* | Wars, sanctions, government action, insolvencies, the credit cycle | Limits by country and obligor, not catastrophe models | Long, with recoveries after payment | Losses cluster when the economy turns; reserves net of recoveries need challenge |
+| Specialty | Contingency; product recall; cyber | Cancellation events; contamination; cyber attacks and outages | Event scenarios; aggregate limits; war and infrastructure exclusions | Short to medium | Systemic events (a pandemic, a cyber event that hits many insureds at once) break the usual independence assumption |
+
+Real losses to use, each to be checked against a primary source before it goes in: the 2017 hurricanes (Harvey, Irma, Maria), Hurricane Ian (2022), Tianjin (2015), Beirut (2020), the Baltimore bridge collapse (2024), Deepwater Horizon (2010), aircraft stranded in Russia (2022), Covid-19 event cancellations (2020), NotPetya (2017), the CrowdStrike outage (2024), Piper Alpha and the excess-of-loss spiral (1988).
 2.2 **How an underwriter decides.** Line size and authority, terms, wordings and how they drive losses, rate and premium base, probable maximum loss. *UW, GOV.*
 2.3 **Pricing and rate adequacy.** Technical price, actual against technical, risk-adjusted rate change, rating factors, experience and exposure rating, burning cost, credibility, cumulative rate. *UW, C&R, CAP.*
 2.4 **The market cycle.** Why prices rise and fall, and what that does to plans, capacity and investors. *UW, FP&A, CAP.*
@@ -144,21 +157,19 @@ Tone: rigorous and precise, as before, but written for a practitioner. That mean
 
 ## 5. The running case
 
-One fictional MGA, **Larkspur Specialty**, followed through every chapter. As a placeholder until the real classes are known, it writes UK and US property, professional indemnity and cyber. Its panel is a Lloyd's syndicate leading on 50%, a London company carrier on 30%, and a fronting insurer on 20% with reinsurers behind it.
+One fictional MGA, **Larkspur Specialty**, followed through every chapter. It is shaped like the reader's own: it writes the same fifteen classes in the six families above, and its panel is the same four sources of capacity: a company market with a right of first refusal on every risk, Syndicate A and Syndicate B at Lloyd's, and a Lloyd's consortium. The pilot chapter S.2 already uses this panel. Shares, limits and commission rates are invented and stay consistent from chapter to chapter.
 
 The case runs through a whole year:
-1. Larkspur's plan and the carriers' view of it.
-2. Pricing and rate change by class.
-3. Its US windstorm exposure against each carrier's limit.
-4. The carriers' reinsurance.
-5. A catastrophe and a large professional indemnity loss.
-6. Reserving the year.
+1. Larkspur's plan, and how each carrier's plan (including the syndicates' Lloyd's business plans) sees it.
+2. The 1 January property treaty and retro renewal: rate change, and how much of it is risk-adjusted.
+3. Exposure: a Gulf of Mexico windstorm across property, energy and marine against each carrier's limit; country limits for political risks and credit; a cyber scenario.
+4. The carriers' own reinsurance, and what it means for the capacity they can give.
+5. The year's losses: a hurricane, a large satellite or aviation loss, and a credit loss that develops slowly with recoveries.
+6. Reserving the year, family by family.
 7. The capital the book consumes at each carrier, and the return it earns.
-8. Profit commission.
-9. An audit finding.
-10. The renewal negotiation.
-
-To be tailored to the reader's own MGA: its classes, territories and panel.
+8. Profit commission, binder by binder.
+9. An audit finding: first-refusal elections recorded after binding.
+10. The renewal negotiation with each of the four carriers.
 
 ## 6. Tools that sit outside the chapters
 
@@ -185,7 +196,7 @@ The CII LM1, LM2 and LM3 study texts for the market's practices, especially LM3 
 
 ## 8. Order of build
 
-1. **Start here** (the map), the running case and the chapter template, piloted on one chapter for review.
+1. **Start here** (the map), the running case and the chapter template, piloted for review. *Done in the source repository: S.1 and S.2 are built, tested at phone, folded and unfolded sizes, and waiting for the reader's review before they go into the live app.*
 2. Then the parts in the order the reader's conversations need them. Proposed:
    1. Part 2 (underwriting and classes) with 4.2 (portfolio);
    2. Part 3 (exposure);

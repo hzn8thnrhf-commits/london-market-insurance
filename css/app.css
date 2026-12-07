@@ -155,6 +155,8 @@ svg { max-width: 100%; }
 .seg { display: flex; align-items: center; justify-content: center; min-width: 0; box-shadow: inset -1.5px 0 0 var(--card); }
 .seg em { font: 650 11.5px var(--sans); font-style: normal; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .k-marks { position: absolute; inset: 0 0 0 0; pointer-events: none; }
+.k-bars.has-marks .k-head b, .k-bars.has-marks .k-head span { position: relative; z-index: 1; background: var(--card); padding: 0 3px; margin: 0 -3px; border-radius: 3px; }
+.k-bars.has-marks .seg em { position: relative; z-index: 1; background: inherit; padding: 0 3px; border-radius: 3px; }
 .k-mark { position: absolute; top: 0; bottom: 16px; width: 0; border-left: 1.5px dashed var(--ink); }
 .k-mark em { position: absolute; top: 100%; left: 0; transform: translateX(-50%); padding-top: 2px; font: 650 11px var(--sans); font-style: normal; white-space: nowrap; }
 .k-mark em.r { transform: translateX(-100%); } .k-mark em.l { transform: none; }
