@@ -1,5 +1,7 @@
 # The Slip: improvement plan
 
+> **Purpose changed (December 2026).** The Slip is now a field guide for a finance business partner in an MGA. The reader needs to understand how the business's functions connect, so as to discuss them with underwriters, the exposure management team, the capital and reserving team, FP&A, underwriting governance, and investors and capital providers. It is no longer exam preparation. The new structure, and a chapter-by-chapter assessment for this purpose, are in [restructure.md](restructure.md). Where this plan refers to the LM syllabuses, read them as sources, not targets.
+
 Status: planned, not started. Drawn from two audits made in December 2026:
 
 - a **first-use audit** on the iPhone Duo (simulated in Chromium at 890×626 unfolded and 466×678 folded, with and without Safari's toolbars);
@@ -161,6 +163,8 @@ Each chapter objective should be tested by at least one end-of-chapter problem, 
 
 ## Track C. Topic expansions
 
+> The new structure in [restructure.md](restructure.md) supersedes the chapter layout proposed in this track. The critiques and fixes below still apply as content and are re-homed: C1 classes of business becomes 2.1; C2 capital becomes 6.2 and 6.3; C3 business planning becomes 7.1 and 7.4; C4 exposure management becomes Part 3; C5 return on capital for investors becomes 6.3, 6.4 and 7.3.
+
 Each expanded topic follows the Track B pattern: core steps, worked examples, a problem set, real cases and sources.
 
 ### C1. Classes of business (currently one LM1 chapter of about 1,100 words)
@@ -314,6 +318,7 @@ Three to five people new to insurance, each doing one chapter while thinking alo
 An experienced London Market underwriter or broker for LM1 and LM2; an actuary for capital, pricing, reserving and exposure; a lawyer for the legal chapters (contract, principles, regulation, wordings). Each reviews accuracy, currency and what a practitioner would consider missing.
 
 ### E4. Map against the current CII syllabuses
+*Lower priority since the change of purpose: use the syllabuses to check nothing important is missing, not as the target.*
 First findings from the LM3 syllabus (75 multiple-choice questions in two hours): learning outcome 1, the framework, about 5 questions; 2, policy wordings, about 16; 3, business planning and capital, about 18; 4, pricing, about 12; 5, methods of writing business, distribution and delegated underwriting, about 24. Outcome 5 is the largest part of the exam, yet the course gives it one short LM3 chapter (about 950 words) and one short LM2 chapter on delegated underwriting. Outcome 2 has one chapter. Both need the same treatment as C2 to C5.
 
 The LM2 text used is the 2018 study text. Obtain the current LM1, LM2 and LM3 syllabuses and their learning outcomes, build a coverage matrix (outcome against chapter and step), and fill the gaps. Check the current exam format for each unit, and add exam-style practice to match.
@@ -378,10 +383,18 @@ Use these to write, check and cite (B3). Paywalled works are noted. Always write
 
 ## Track D. Suggested order
 
-1. **A3 and B8**: fix the broken objectives screen and the factual errors (small, high value).
-2. **A1 and A2**: make interactions visible and fix the folded reading area. Every later expansion makes this worse until it is done.
-3. **B1 to B4 pattern on one chapter**: build the layered depth, worked example, problem set, real case and sources on one chapter (Capital is a good candidate) and review it before rolling out.
-4. **C2 and C5 together** (they share the return-on-capital formula and the running syndicate), **then C3, C4 and C1**, using the agreed pattern. Fix the return-on-capital errors listed in B8 as part of C5, not later.
-5. **B5 to B7, B9 and A4 to A7** alongside, then a full accuracy review (end of B8).
+Superseded by section 8 of [restructure.md](restructure.md). In short:
 
-Track E fits in as follows: **E1 and E11 first** (real-device sizes and automated checks underpin everything else); **E4 and E8 before writing** the expansions (they set what to cover and how); **E2, E3, E5 and E6 after** the first chapter is rebuilt in the new pattern (step 3), so testers and experts review the new form; **E7, E9 and E10** as the expansions land.
+1. **Quick corrections**: the broken objectives screen (A3) and the factual and calculation errors (B8).
+2. **Interface**: make every question and slider visible when a step opens, and fix the folded reading area (A1, A2).
+3. **Start here**: the map of the business, the running case (Larkspur Specialty) and the chapter template, piloted on one chapter for review.
+4. **Parts in the order the reader's conversations need them**:
+   1. underwriting and classes, with portfolio management;
+   2. exposure;
+   3. capital and capital providers;
+   4. reserving;
+   5. governance and the panel;
+   6. planning and finance;
+   7. reinsurance;
+   8. foundations.
+5. **Alongside**: the remaining items in Tracks A, B and E as each part is rebuilt.
