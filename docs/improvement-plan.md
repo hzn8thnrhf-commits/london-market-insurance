@@ -61,6 +61,35 @@ Allow a question to be retried. Add a review mode (questions only, shuffled, acr
 
 ## Track B. Bringing the content to textbook standard (applies to every chapter)
 
+### Verdict of the content audit
+
+As it stands, The Slip is a good interactive primer, closer to a well-made set of lecture slides with exercises than to the textbook a course is built on. It would not rate as a high-quality undergraduate textbook.
+
+| Dimension | Score /5 | Reason |
+| --- | --- | --- |
+| Structure and clarity | 4 | Objectives, one idea per step, a summary, defined terms |
+| Interactivity and checking understanding | 3.5 | Good questions with feedback on wrong answers, slider challenges; no end-of-chapter problems, answers cannot be retried |
+| Depth | 1.5 | About 34,000 words across 29 chapters, roughly 1,200 per chapter |
+| Real-world grounding | 1 | No real market event is named; nearly every number is invented |
+| Sources and currency | 1.5 | 6 cases and 19 statutes named, but no references, no further reading, no "correct as at" date |
+| Quantitative rigour | 2 | Models compute with formulas the reader never sees; about 15 places show any working |
+| Accuracy | 3 | Mostly sound, but errors found (B8) and not everything checked |
+
+**What good textbooks do, and the target for this track:**
+
+1. Depth in layers: a clear core, then the mechanics, the exceptions and the debates.
+2. Worked examples showing every line of a calculation, followed by graded problems (recall, application, analysis) with answers.
+3. Real cases and dated, sourced data.
+4. Sources: statutes with section numbers, case citations, regulator rulebooks, further reading, a "correct as at" date.
+5. The mathematics shown, not only its result.
+6. A running case that ties chapters together.
+7. Critical perspective: limitations, debates, incentives.
+8. Assessment that tests the stated objectives.
+
+Items B1 to B9 below implement these. **Measure of success:** re-scoring the table above, with every dimension at 4 or better.
+
+**Limits of the audit.** The CII study texts were not available when the audit was made, so the course was judged against textbook practice, not page by page against LM1 to LM3. Legal citations still need checking against primary sources.
+
 The course is about 34,000 words across 29 chapters, an average of about 1,200 words a chapter. A single undergraduate textbook chapter is typically several times that. The aim is not to make every step longer (the step player works because steps are short) but to add depth in layers.
 
 ### B1. Layered depth
@@ -109,6 +138,8 @@ Errors found in this audit (to correct first):
 | LM1 · What London insures, marine | "Marine underwriters also write most political risks, including war and confiscation" | Conflates marine war, political violence and political risk (confiscation, contract frustration, credit), which are distinct specialty classes |
 | LM2 · Reinsurance methods | Order of recovery stated as a fixed rule | It depends on each contract's inuring provisions; facultative-then-proportional-then-non-proportional is the usual arrangement, not law |
 | LM3 · The market framework | Governance Code said to apply to companies "with a premium listing" | The UK listing regime was reformed in 2024; restate in current terms |
+
+Sources for the first two corrections: [Financial Ombudsman Service, award limits](https://www.financial-ombudsman.org.uk/news/fca-confirms-increase-award-limits-2); [Munich Re, space and satellite insurance](https://www.munichre.com/en/solutions/for-industry-clients/space-and-satellite-insurance-solutions.en.html).
 
 The statutes and cases cited were written from knowledge and have not been checked against primary sources. An expert or source-based review of the whole course should follow these corrections.
 
