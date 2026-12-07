@@ -1,5 +1,5 @@
 /* The Slip — offline support. Bump VERSION whenever app files change. */
-const VERSION = "the-slip-v13";
+const VERSION = "the-slip-v14";
 const SHELL = [
   "./",
   "index.html",
@@ -37,6 +37,10 @@ const SHELL = [
   "js/chapters/c27.js",
   "js/chapters/c28.js",
   "js/chapters/c29.js",
+  "js/extra.js",
+  "js/ref/teams.js",
+  "js/ref/classes.js",
+  "js/ref/kpis.js",
   "js/app.js",
   "manifest.webmanifest",
   "icons/icon.svg",

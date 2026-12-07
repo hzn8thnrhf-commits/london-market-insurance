@@ -1,6 +1,6 @@
 # The Slip, restructured: a field guide to how an MGA works
 
-Status: proposed structure, not yet built. December 2026.
+Status: two pilot chapters built and live, with the reference shelf, scenario checks and spaced review added after the review of 7 December 2026 (section 9). The remaining parts are still to build.
 
 ## 1. Who this is for
 
@@ -141,19 +141,20 @@ Kept in full and searchable, but outside the main path: contract formation; inte
 
 ## 4. How each chapter will work
 
-Every chapter keeps the short step format and ends with a set of practical tools:
+Every chapter keeps the short step format. Revised after the review of 7 December 2026:
 
-1. **In one minute**: what it is, and why finance should care, with an analogy (from finance where possible) wherever one makes the mechanism click.
-2. **How it works**: the mechanics, with worked numbers and the formula shown.
+1. **In one minute**, first: the chapter's main points up front, then what you should be able to do by the end. The steps that follow show why each point holds.
+2. **How it works**: the mechanics, with worked numbers and the formula shown. Sliders ask for a judgement (where do two deals pay the same? which limit binds first?), not just arithmetic.
 3. **In the numbers**: which KPIs, P&L lines or balance sheet items move, and in which direction.
 4. **Connections**: what this team needs from the others, what it gives them, and "if this changes, that moves".
-5. **Questions to ask**, by team.
+5. **Questions to ask**, by team. Each question says what a good answer sounds like, and what to ask next if you do not get one.
 6. **Red flags**: the signs that something is going wrong.
 7. **Real example**: a dated, sourced event.
 8. **The running case**: what this looks like at the fictional MGA (section 5).
-9. **Check yourself**: a few questions, with retry.
+9. **Check yourself**: two or three scenarios from an MGA finance seat, each answered in your own head first, then compared with a model answer and rated. They return in the daily review.
+10. **Take it to work**: two closing prompts, "Check how we do it here" (what differs between MGAs, to find out at yours) and "Try it at work" (one use of the idea on your own book).
 
-Tone: rigorous and precise, as before, but written for a practitioner. That means saying how terms are used in the room as well as what they mean.
+Tone: rigorous and precise, written for an experienced finance professional who is new to insurance. General finance (hurdle rates, leverage, the three statements, averages) is stated in a sentence; the space goes to what is different in insurance. Analogies are used where one makes a mechanism click, not to map everything onto banking.
 
 ## 5. The running case
 
@@ -172,6 +173,9 @@ The case runs through a whole year:
 10. The renewal negotiation with each of the four carriers.
 
 ## 6. Tools that sit outside the chapters
+
+*Built so far (December 2026): the reference shelf ("Before a meeting") with 8 team cards, 15 class cards with dated market notes and real losses, 34 measures, a question bank drawn from the cards, the glossary, and a daily review. The ownership matrix is covered by the team cards for now.*
+
 
 - **The map** (Start here), linked from every chapter.
 - **KPI dictionary**: every metric with its formula, units, who owns it, and what moves it. It covers:
@@ -196,14 +200,31 @@ The CII LM1, LM2 and LM3 study texts for the market's practices, especially LM3 
 
 ## 8. Order of build
 
-1. **Start here** (the map), the running case and the chapter template, piloted for review. *Done in the source repository: S.1 and S.2 are built, tested at phone, folded and unfolded sizes, and waiting for the reader's review before they go into the live app.*
-2. Then the parts in the order the reader's conversations need them. Proposed:
-   1. Part 2 (underwriting and classes) with 4.2 (portfolio);
-   2. Part 3 (exposure);
-   3. Part 6 (capital and capital providers);
-   4. Part 5 (reserving);
-   5. Part 8 (governance and the panel);
-   6. Part 7 (planning and finance);
+1. **Start here** (the map and your panel), the chapter template and the running case, piloted. *Done and live.*
+2. **The reference shelf and daily review**, built before more course: team cards, class cards, measures and the question bank, so they are useful in meetings now. *Done and live, December 2026. Class cards' market notes are dated and need refreshing each quarter.*
+3. **Scenario checks and the two closing prompts** added to the 29 existing chapters, with general-finance explanations trimmed. *Done and live.*
+4. Then the parts, in the order the reader's work needs them:
+   1. Part 7 (planning and performance) with binder economics: commission, profit commission, sliding scales and deficits;
+   2. Part 2 (underwriting and classes) with 4.2 (portfolio);
+   3. Part 3 (exposure);
+   4. Part 6 (capital and capital providers);
+   5. Part 5 (reserving);
+   6. Part 8 (governance and the panel);
    7. Part 4.1 (reinsurance);
    8. Part 1 (foundations, mostly compressing existing chapters).
-3. The interface fixes in Track A of the improvement plan go alongside, starting with making every question and slider visible when a step opens.
+5. The interface fixes in Track A of the improvement plan go alongside, starting with making every question and slider visible when a step opens.
+
+## 9. Review of 7 December 2026
+
+The reader is an experienced finance professional (seven years, from investment banking), new to business partnering in an MGA. The review kept the content and changed how it is taught:
+
+1. **Point first.** Every chapter opens with its main points.
+2. **Less general finance, same insurance depth.** General finance is stated briefly; sliders test judgement. The "Follow the money" exercise now compares a flat commission with a lower commission plus profit share, and asks where they pay the same.
+3. **Scenario checks.** Two or three per chapter, with model answers (64 in all). "Questions to ask" now say what a good answer sounds like and what to ask next.
+4. **Spaced review.** Every question and scenario answered returns after 1, 2, 4, 8, 16 and 32 days; a miss sends it back to the start.
+5. **Reference before course.** Team cards, class cards (each with a dated market note), measures and the question bank, built first.
+6. **Two closing prompts per chapter.** "Check how we do it here" and "Try it at work".
+
+**Dropped:** banking comparisons for every concept, a companion Excel workbook, cutting the course to ten chapters, and a 90-day plan.
+
+**Open:** confirm what "structured products" means at the reader's MGA (the class card assumes credit and political risk cover for lenders).

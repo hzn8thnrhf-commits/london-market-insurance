@@ -1,6 +1,6 @@
 /* Start here · 2 — Your panel */
 (() => {
-  const { bars, flow, stats, recap, pct, money, num } = window.SLIP.kit;
+  const { bars, flow, stats, recap, pct, money, qa } = window.SLIP.kit;
 
   /* Selection: risks' expected loss ratios spread evenly from 40% to 80%; the company market takes 30% of premium. */
   const pick = (v) => { const s = v.sel / 100, co = 60 - 14 * s, rest = (60 - 0.3 * co) / 0.7; return { co, rest }; };
@@ -21,6 +21,16 @@
     return { rows, sep: rows.reduce((a, r) => a + r.pc, 0), pooled: 0.2 * Math.max(0, 70 - lr), lr };
   };
 
+  /* Questions about the panel, one per team. */
+  const PQ = [
+    ["Underwriting", { q: "How often does the company market elect, on which classes, and at what share?", good: "Election rates by class and quarter, with the average share taken, drawn from the binding records.", next: "Where it elects most, how do its results compare with the rest of the panel’s?" }],
+    ["Governance", { q: "Can we show every election and its timing, carrier by carrier?", good: "A log of every risk with the election, when it was made and by whom, tested at the last audit.", next: "How many elections were recorded after binding, and why?" }],
+    ["Exposure", { q: "Which carrier’s limit binds first in each zone and country, and when?", good: "Limits by carrier, with usage now and the date each is projected to fill on plan.", next: "If the company market elected a larger share, which limit would bind first then?" }],
+    ["Reserving", { q: "How do loss ratios differ by carrier, and how much of the gap is selection?", good: "Ultimate loss ratios by carrier and class, with the gap split into mix of classes and selection within a class.", next: "Has the gap lasted more than two years?" }],
+    ["FP&A", { q: "How much commission and profit commission comes from each binder, and how is profit commission grouped?", good: "Income by binder, the grouping and deficit terms, and the accrual on each.", next: "What would last year have paid if profit commission had been grouped across binders?" }],
+    ["Carriers", { q: "What would each of you need to see to increase your line?", good: "Specific conditions: a loss ratio, data quality, a class mix, an audit result.", next: "If we met them by the next review, how much more would you write?" }]
+  ];
+
   window.SLIP.chapters.push({
     id: "panel", part: "START",
     title: "Your panel",
@@ -33,7 +43,27 @@
       "Work out which carrier’s limit stops the panel first, and how the first-refusal share changes it.",
       "Explain why separate binders give separate results and separate profit commission."
     ],
-    init: { sel: 0, e: 80, c: 50, p: 60 },
+    gist: [
+      "A consortium pools several syndicates under one manager; each member is liable only for its share.",
+      "First refusal lets the company market choose first, and selection moves results onto the rest of the panel.",
+      "Each carrier’s limits fill at the rate of its share; the first to fill stops the agreed split.",
+      "Separate binders give separate results, so how profit commission is grouped is worth real money.",
+      "The MGA must be able to show every carrier that allocation was fair."
+    ],
+    checks: [
+      { who: "Quarterly review", sit: "At the quarterly review, the company market’s loss ratio on your book is 48% and Syndicate A’s is 63%. Both write the same classes.", nums: [["Company market", "48%"], ["Syndicate A", "63%"]],
+        q: "What could explain the gap, and what would you check?",
+        a: "Three explanations: a different mix within the classes; chance, such as two large losses landing on Syndicate A; or selection, with first refusal taking the better risks.\n\nCheck loss ratios by carrier within each segment, the election log (which risks the company market took, when, and on what information), and whether the gap lasts over several years. If it is selection, expect Syndicate A to raise it at renewal, and be ready to show the process was followed." },
+      { who: "Capacity", sit: "In March, exposure management warns that Syndicate B’s limit for Country X is already full. The political risk underwriter has three more risks there in the pipeline.",
+        q: "What are the options, and what does each cost?",
+        a: "Ask Syndicate B for more limit, which it may refuse or price. Let the company market elect a larger share, if the agreement allows, though its limit may fill next. Place more with Syndicate A and the consortium, if the agreements let one carrier take up another’s share. Buy reinsurance. Or decline the risks.\n\nEach option changes someone’s numbers: commission differs by carrier, and declining costs premium and broker goodwill. Also ask why the limit filled by March: the projection should have warned you sooner." },
+      { who: "Year end", sit: "FP&A proposes accruing profit commission on all four binders. The consortium’s binder, which writes only property treaty and retro, is at a 95% loss ratio after a hurricane. The other three are between 55% and 60%.", nums: [["Consortium", "95%"], ["Others", "55–60%"]],
+        q: "What should be accrued, and what would you check?",
+        a: "Binder by binder: nothing on the consortium, which is far past its threshold, and an accrual on the other three based on reserving’s ultimates, not reported loss ratios.\n\nBut check the agreements. If profit commission is grouped across binders, or deficits carry forward, the consortium’s loss may reduce the others’ commission too, and follow into next year. And ask how settled the hurricane estimate is: catastrophe losses often develop for two years." }
+    ],
+    local: ["The first refusal clause: the share the company market may take, how long it has to decide, and what happens when it declines.", "How profit commission is grouped on each binder, and whether deficits carry forward.", "Who keeps the election log, and when it was last audited."],
+    work: ["Compare the company market’s loss ratio with the rest of the panel’s for the last three years.", "For one country or zone, find which carrier’s limit fills first, and when."],
+    init: { sel: 0, e: 80, c: 50, p: 60, qt: 0 },
     steps: [
       {
         h: "Four sources of capacity",
@@ -227,15 +257,9 @@
       },
       {
         h: "Questions to ask",
-        say: "Questions that connect the panel to each team.",
-        scene: () => recap([
-          "Underwriting: how often does the company market elect, on which classes, and at what share?",
-          "Governance: can we evidence every election and its timing, carrier by carrier?",
-          "Exposure management: which carrier’s limit binds first in each zone and country, and when will it?",
-          "Capital and reserving: how do loss ratios differ by carrier, and how much of that is selection?",
-          "FP&A: how much commission and profit commission comes from each binder, and how is profit commission grouped?",
-          "Capacity providers: what would each of you need to see to increase your line?"
-        ])
+        say: "Questions that connect the panel to each team. Pick a team: each question comes with what a good answer sounds like, and what to ask next if you do not get one.",
+        scene: (v) => `<div class="qa-set">${qa(PQ[v.qt][1])}</div>`,
+        ctl: [{ k: "qt", label: "Who you are asking", opts: PQ.map((x) => x[0]) }]
       },
       {
         h: "Red flags",
@@ -247,17 +271,6 @@
           "Risks seem to follow commission rates rather than the written allocation rules",
           "Profit commission is accrued binder by binder while another binder is losing money",
           "One carrier’s bordereaux are routinely later than the others’"
-        ])
-      },
-      {
-        h: "Summary",
-        say: "These pilot chapters set the pattern for the rest of the guide: the idea, the numbers, the connections, the questions to ask and the red flags.",
-        scene: () => recap([
-          "A consortium pools several syndicates under one manager; each member is liable only for its share.",
-          "First refusal lets the company market choose first, and selection moves results onto the rest of the panel.",
-          "Each carrier’s limits fill at the rate of its share; the first to fill stops the agreed split.",
-          "Separate binders give separate results, so how profit commission is grouped is worth real money.",
-          "The MGA must be able to show every carrier that allocation was fair."
         ])
       }
     ]

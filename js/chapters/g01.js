@@ -1,6 +1,6 @@
 /* Start here · 1 — How an MGA works */
 (() => {
-  const { bars, flow, stats, recap, pct, money } = window.SLIP.kit;
+  const { bars, flow, stats, recap, qa } = window.SLIP.kit;
 
   /* The people round the table. Order sets the map grid: two columns, four rows. */
   const T = [
@@ -92,6 +92,19 @@
     ["Return", ["cap", "cr", "fpa", "uw"], "The capacity providers’ return on the capital the book uses decides whether capacity stays. The MGA’s own return is its commission and profit commission, less its costs. Profit commission links the two."]
   ];
 
+  /* Two ways to pay the MGA, per £100 of premium: brokerage £15 and the carrier’s own costs £5 come off first.
+     Deal A: 15% flat. Deal B: 10% plus 20% of the carrier’s profit. They pay the same at a 45% loss ratio. */
+  const deal = (lr) => {
+    const pre = 70 - lr, pc = 0.2 * Math.max(0, pre);
+    return { a: 15, ca: 65 - lr, pc, b: 10 + pc, cb: pre - pc };
+  };
+  const gbp = (x) => { const r = Math.round(x * 10) / 10; return r < 0 ? `−£${-r}` : `£${r}`; };
+  const kept = (x) => (x >= 0 ? [[x, "good"]] : [[-x, "bad", "Loss"]]);
+
+  /* Who you are meeting: the questions come from the reference cards. */
+  const QT = [["uw", "Underwriting"], ["em", "Exposure"], ["cr", "Reserving"], ["fpa", "FP&A"], ["gov", "Governance"], ["cap", "Carriers"], ["inv", "Investors"], ["clm", "Claims"]];
+  const teamQs = (i) => { const t = ((window.SLIP_REF || {}).teams || []).find((x) => x.id === QT[i][0]); return t ? `<div class="qa-set">${t.questions.slice(0, 2).map((x) => qa(x)).join("")}</div>` : ""; };
+
   window.SLIP.chapters.push({
     id: "mgamap", part: "START",
     title: "How an MGA works",
@@ -104,7 +117,28 @@
       "Place each team’s work in the year.",
       "Say which teams move the five numbers everyone argues about: premium, loss ratio, costs, capital and return."
     ],
-    init: { team: 2, b: 15, m: 12, num: 0 },
+    gist: [
+      "The MGA decides; its capacity providers carry the risk and the capital.",
+      "Risk moves along the chain, money moves both ways, data flows to the carriers, and decisions flow down from their appetite.",
+      "Only the MGA sees the whole portfolio, across every carrier.",
+      "How the MGA is paid, flat commission or a share of profit, decides how its income moves with the loss ratio.",
+      "Each team owns part of five numbers: premium, loss ratio, costs, capital and return.",
+      "Problems usually show first as two teams’ numbers that do not agree."
+    ],
+    checks: [
+      { who: "Monthly MI", sit: "At the end of October, property treaty premium is 12% ahead of plan. The rate change is four points worse than plan.", nums: [["Premium", "+12%"], ["Rate", "−4 pts"]],
+        q: "Which teams would you talk to, and what would you ask each?",
+        a: "**Underwriting:** with rates below plan, the extra premium must be more exposure or new cedants, perhaps in lower layers. How much is rate, exposure and new business, and how much is estimated premium that will adjust later?\n\n**Exposure management:** what has the extra exposure done to modelled losses, and which carrier’s limit is now nearer? **Reserving:** does the plan loss ratio still hold at lower rates? **FP&A:** commission is up, but is profit commission now at risk? **Carriers:** were they expecting this growth?\n\nGood news on premium is often news for someone else: always ask what the premium bought." },
+      { who: "A carrier writes", sit: "Syndicate A writes that 18% of the D&F locations in your last bordereau have no coordinates, so its exposure team has had to place them by postcode.",
+        q: "Why is this a commercial problem rather than an administrative one, and what would you do?",
+        a: "Without coordinates, the syndicate’s catastrophe models place those risks only roughly, so its modelled losses, capital and Lloyd’s returns for your business are less reliable. It may load them for the uncertainty, which makes your book look more expensive to support, and that shows up in capacity and terms at renewal.\n\nAsk exposure management which risks and which underwriters or coverholders lack the data; fix the largest first; agree a date with the syndicate; and ask governance to make coordinates a required field before binding." },
+      { who: "Year end", sit: "In December, the 2026 cyber year shows a 35% loss ratio against a 60% plan. The CEO asks whether you can accrue more profit commission.", nums: [["Reported", "35%"], ["Plan", "60%"]],
+        q: "What would you say?",
+        a: "Not yet. Cyber claims are reported late, and one systemic event can change a year, so a 35% reported loss ratio after twelve months says little about the ultimate. Reserving will hold the year near plan until experience matures, and profit commission should follow reserving’s ultimate, not the reported figure.\n\nAlso ask whether the 60% plan reflects four years of rate cuts. If anything, the risk is that the ultimate ends above plan." }
+    ],
+    local: ["Who owns the relationship with each of the four capacity providers.", "Which teams on the map are in-house and which are outsourced, such as claims administrators or modelling support.", "The month-end and quarter-end timetable: who sends what to whom, and when."],
+    work: ["Draw the map for your own MGA and put one name in each box.", "Pick one number you report and trace it back through every team that touched it."],
+    init: { team: 2, lr: 60, num: 0, q: 0 },
     steps: [
       {
         h: "Who is in the room",
@@ -183,22 +217,25 @@
       },
       {
         h: "Follow the money",
-        say: "Money moves the other way. From £100 of premium the broker keeps brokerage, the MGA keeps its commission, and the capacity providers receive the rest. From that they pay every claim and their own costs. Their profit is what your profit commission is a share of.",
+        say: "Money moves the other way. From £100 of premium the broker keeps £15 and the carrier’s own costs take £5. What is left pays the claims, the MGA and the carrier’s profit.\n\nThere are two common ways to pay the MGA. Deal A is a flat 15% commission. Deal B is 10% commission plus 20% of the carrier’s profit. Move the loss ratio and watch who does better.",
         scene: (v) => {
-          const car = 100 - v.b - v.m, prof = car - 55 - 5;
-          return stats([["Broker keeps", `£${v.b}`], ["MGA keeps", `£${v.m}`, "c1"], ["Carriers keep", prof < 0 ? `−£${-prof}` : `£${prof}`, prof < 10 ? "bad" : "good"]]) +
+          const d = deal(v.lr), tone = (x, y) => (x > y ? "good" : x < y ? "bad" : "c1");
+          return stats([["MGA, deal A", gbp(d.a)], ["MGA, deal B", gbp(d.b), tone(d.b, d.a)], ["Carrier, deal A", gbp(d.ca), d.ca < 0 ? "bad" : ""], ["Carrier, deal B", gbp(d.cb), d.cb < 0 ? "bad" : ""]]) +
             bars([
-              { label: "£100 of premium", segs: [[v.b, "c2", "Broker"], [v.m, "c1", "MGA"], [car, "c3", "Carriers"]] },
-              { label: "The carriers’ share", right: `£${car}`, segs: [[55, "bad", "Claims 55%"], [5, "soft2", ""], [Math.max(prof, 0), "good", "Profit"]] }
-            ], { max: 100 });
+              { label: "MGA, deal A: 15% flat", right: gbp(d.a), segs: [[d.a, "c1", "Commission"]] },
+              { label: "MGA, deal B: 10% and a profit share", right: gbp(d.b), segs: [[10, "c1", "Commission"], [d.pc, "c3", d.pc >= 4 ? "Share" : ""]] },
+              { label: "Carrier keeps, deal A", right: gbp(d.ca), segs: kept(d.ca) },
+              { label: "Carrier keeps, deal B", right: gbp(d.cb), segs: kept(d.cb) }
+            ], { max: 40 });
         },
-        ctl: [{ k: "b", label: "Brokerage", min: 10, max: 25, step: 1, fmt: (x) => `£${x}` }, { k: "m", label: "MGA commission", min: 5, max: 20, step: 1, fmt: (x) => `£${x}` }],
+        ctl: [{ k: "lr", label: "Loss ratio", min: 30, max: 90, step: 5, fmt: (x) => `${x}%` }],
         goal: {
-          say: "With brokerage at £20, find the MGA commission that leaves the carriers £10 of profit, assuming claims of £55 and costs of £5.",
-          test: (v) => v.b === 20 && v.m === 10,
-          done: "£10. Every pound of commission the MGA takes is a pound off the carriers’ margin. That is why commission and profit commission are negotiated together: a lower commission plus a share of profit can suit both sides."
+          v: 2,
+          say: "Find the loss ratio at which the MGA earns the same under both deals.",
+          test: (v) => v.lr === 45,
+          done: "45%. Below it deal B pays the MGA more; above it, less. At 45% the carrier keeps £20 either way too: the pot is the same and only its split changes. So which deal each side prefers depends on the loss ratio it expects. An MGA that asks for deal B is backing its own book; a carrier that insists on it is protecting itself against the MGA being wrong. And deal B’s share is paid years later, once the loss ratio is known, so it is worth less today than it looks."
         },
-        live: (v) => `The carriers receive £${100 - v.b - v.m}. After claims of £55 and their own costs of £5, they keep **${100 - v.b - v.m - 60 < 0 ? "−£" + (60 + v.b + v.m - 100) : "£" + (100 - v.b - v.m - 60)}**.`
+        live: (v) => { const d = deal(v.lr); return `At a ${v.lr}% loss ratio, deal A pays the MGA **${gbp(d.a)}** and deal B **${gbp(d.b)}** (£10 of commission and ${gbp(d.pc)} of profit share). The carrier keeps **${gbp(d.ca)}** under deal A and **${gbp(d.cb)}** under deal B.`; }
       },
       {
         h: "When the money arrives",
@@ -334,26 +371,9 @@
       },
       {
         h: "Questions to ask",
-        say: "Each team owns part of the picture. These questions connect the parts.",
-        scene: () => recap([
-          "Underwriters: how much of this year’s growth is rate, how much exposure, and how much new business?",
-          "Exposure management: where is each carrier against its limits, and which limit binds first?",
-          "Capital and reserving: what is the ultimate loss ratio by underwriting year, and what moved it this quarter?",
-          "FP&A: which carriers and classes drive commission income, and when does profit commission become cash?",
-          "Governance: which referrals and breaches arose this quarter, and why?",
-          "Capacity providers: what does our book earn on your capital, and what would make you write more of it?"
-        ])
-      },
-      {
-        h: "Summary",
-        say: "The next chapter looks closely at your panel: first refusal, consortia, limits and profit commission.",
-        scene: () => recap([
-          "The MGA decides; its capacity providers carry the risk and the capital.",
-          "Risk moves along the chain, money moves both ways, data flows to the carriers, and decisions flow down from their appetite.",
-          "Only the MGA sees the whole portfolio, across every carrier.",
-          "Each team owns part of five numbers: premium, loss ratio, costs, capital and return.",
-          "Problems usually show first as two teams’ numbers that do not agree."
-        ])
+        say: "Every team owns part of the picture. Pick who you are meeting: each question comes with what a good answer sounds like, and what to ask next if you do not get one. The reference cards hold the full set, with red flags.",
+        scene: (v) => teamQs(v.q),
+        ctl: [{ k: "q", label: "Who you are meeting", opts: QT.map((x) => x[1]) }]
       }
     ]
   });
