@@ -5,7 +5,7 @@ Status: planned, not started. Drawn from two audits made in December 2026:
 - a **first-use audit** on the iPhone Duo (simulated in Chromium at 890×626 unfolded and 466×678 folded, with and without Safari's toolbars);
 - a **content audit** against the standard of an undergraduate textbook.
 
-Work is grouped into four tracks. Within each, items are in priority order.
+Work is grouped into six tracks: A to C are changes, D is the order of work, E lists further reviews, F lists sources. Within each, items are in priority order.
 
 ---
 
@@ -190,6 +190,80 @@ Expand to three chapters.
 
 ---
 
+## Track E. Further reviews still to make
+
+Neither audit covered these. Each is worth doing before or alongside the content expansion.
+
+### E1. Test on a real iPhone Duo
+Every finding so far comes from Chromium at assumed sizes (890×626 unfolded, 466×678 folded, Safari toolbars estimated at about 90px). Measure the real viewport in Safari and as a Home Screen app, folded and unfolded, in both orientations. Check whether Safari reports the fold through the viewport-segments media query; if not, the layout depends entirely on the width rule. Re-run the A1 audit at the true sizes.
+
+### E2. Watch real learners
+Three to five people new to insurance, each doing one chapter while thinking aloud. Note where they hesitate, skip, misread a question or miss a slider. This tests what the scripted audit cannot: whether the explanations actually teach.
+
+### E3. Expert review of the subject matter
+An experienced London Market underwriter or broker for LM1 and LM2; an actuary for capital, pricing, reserving and exposure; a lawyer for the legal chapters (contract, principles, regulation, wordings). Each reviews accuracy, currency and what a practitioner would consider missing.
+
+### E4. Map against the current CII syllabuses
+The LM2 text used was the 2017 edition. Obtain the current LM1, LM2 and LM3 syllabuses and their learning outcomes, build a coverage matrix (outcome against chapter and step), and fill the gaps. Check the current exam format for each unit, and add exam-style practice to match.
+
+### E5. Accessibility
+A WCAG 2.2 AA review: VoiceOver reading order and labels for charts and diagrams; text alternatives for every model; colour contrast in light and dark mode; meaning carried by colour alone (red and green answer states, chart tones); support for the iOS text size setting; reduced motion.
+
+### E6. Diagrams
+A review of all flow diagrams and charts for legibility on the folded screen, consistent use of colour, labels that collide, and whether each picture explains more than the text beside it. Replace diagrams that only restate a list.
+
+### E7. Glossary
+Check every definition for accuracy and consistency with the lessons, add the missing terms (B7), and cover terms introduced by the expansions.
+
+### E8. Style guide
+A short house style: British spelling, number and currency formats (£m, £bn, percentages), how statutes and cases are cited, how terms are introduced, tone for the main text, the slider commentary and the answer feedback. Apply it in one pass.
+
+### E9. Keeping it current
+An annual review, each spring, of figures that change: Ombudsman award limits, compensation scheme limits, insurance premium tax rates, Lloyd's capital uplift, regulatory reforms (Solvency UK, listing rules), market statistics. Keep a dated list of every such figure and where it appears.
+
+### E10. Rights and attribution
+The structure follows the CII study texts and must stay in our own words. Check that no passage is close to the texts, credit sources (B3), quote nothing beyond short extracts, and keep a disclaimer that the course is not affiliated with the CII or Lloyd's.
+
+### E11. Automated checks in the repository
+The audit scripts used so far (walk every step at several sizes; check every question and challenge; measure what is visible without scrolling) lived in a temporary workspace and have already been lost once. Put them in the repository with instructions, and run them before every release.
+
+---
+
+## Track F. Sources for the content
+
+Use these to write, check and cite (B3). Paywalled works are noted. Always write in our own words.
+
+### Law and regulation (primary, free)
+- **Legislation:** [legislation.gov.uk](https://www.legislation.gov.uk) for the Marine Insurance Act 1906, Consumer Insurance (Disclosure and Representations) Act 2012, Insurance Act 2015, Third Parties (Rights against Insurers) Act 2010, Contracts (Rights of Third Parties) Act 1999, Consumer Rights Act 2015, FSMA 2000 and 2023, Bribery Act 2010, Proceeds of Crime Act 2002, Data Protection Act 2018.
+- **Cases:** [BAILII](https://www.bailii.org) and the [UK Supreme Court](https://www.supremecourt.uk), including *FCA v Arch* [2021] UKSC 1.
+- **FCA Handbook:** [handbook.fca.org.uk](https://handbook.fca.org.uk): PRIN (including the Consumer Duty), ICOBS (conduct and claims), CASS 5 (client money), PROD (product governance and fair value), DISP (complaints and Ombudsman limits), SYSC and COCON (governance and conduct rules).
+- **PRA Rulebook and supervisory statements:** [Bank of England, prudential regulation](https://www.bankofengland.co.uk/prudential-regulation): Solvency UK, technical provisions and the risk margin, internal models, the ORSA, insurance stress tests.
+- **Other authorities:** HMRC guidance on insurance premium tax; OFSI financial sanctions guidance; ICO guidance on personal data breaches; [Financial Ombudsman Service](https://www.financial-ombudsman.org.uk); [FSCS](https://www.fscs.org.uk).
+
+### The London Market (free unless noted)
+- **Lloyd's** ([lloyds.com](https://www.lloyds.com)): annual reports and results; Principles for doing business; market bulletins; realistic disaster scenario specifications; capital setting guidance; delegated authority guidance; Blueprint Two.
+- **Market bodies:** [LMA](https://www.lmalloyds.com) (model clauses and wordings), [IUA](https://www.iua.co.uk) (London Company Market statistics report), the London Market Group (market size and "London Matters" reports), LIIBA, Velonetic (bureau processing).
+- **Placing standards:** the Market Reform Contract standard and guidance; the General Underwriters' Agreement.
+
+### Market data and catastrophe history
+- **Swiss Re Institute** *sigma* reports (catastrophe losses, market size); **Munich Re** NatCat data.
+- Reinsurance broker market reports (Gallagher Re, Aon, Howden, Guy Carpenter) for rate movements and renewals.
+- Rating agency sector reports (AM Best, S&P, Fitch); some are free summaries, full reports paywalled.
+- [Artemis](https://www.artemis.bm) for catastrophe bonds and insurance-linked securities.
+- [Oasis Loss Modelling Framework](https://oasislmf.org): an open-source catastrophe modelling platform, useful for showing how a model works inside.
+
+### Actuarial texts (free unless noted)
+- Casualty Actuarial Society ([casact.org](https://www.casact.org)): Werner and Modlin, *Basic Ratemaking* (pricing); Friedland, *Estimating Unpaid Claims Using Basic Techniques* (reserving, triangles).
+- Institute and Faculty of Actuaries ([actuaries.org.uk](https://www.actuaries.org.uk)): general insurance working party papers on reserving, pricing and capital.
+- Klugman, Panjer and Willmot, *Loss Models* (paywalled): loss distributions, credibility.
+
+### Textbooks and reference works (paywalled)
+- Rejda and McNamara, *Principles of Risk Management and Insurance*; Harrington and Niehaus, *Risk Management and Insurance*: models of undergraduate textbook structure.
+- Birds, *Birds' Modern Insurance Law*; Merkin, *Colinvaux's Law of Insurance*: insurance law.
+- The current CII study texts for LM1, LM2 and LM3, and the CII's own syllabus documents (E4).
+
+---
+
 ## Track D. Suggested order
 
 1. **A3 and B8**: fix the broken objectives screen and the factual errors (small, high value).
@@ -197,3 +271,5 @@ Expand to three chapters.
 3. **B1 to B4 pattern on one chapter**: build the layered depth, worked example, problem set, real case and sources on one chapter (Capital is a good candidate) and review it before rolling out.
 4. **C2, C4, C3, C1**: expand capital, exposure, planning, then classes, using the agreed pattern.
 5. **B5 to B7, B9 and A4 to A7** alongside, then a full accuracy review (end of B8).
+
+Track E fits in as follows: **E1 and E11 first** (real-device sizes and automated checks underpin everything else); **E4 and E8 before writing** the expansions (they set what to cover and how); **E2, E3, E5 and E6 after** the first chapter is rebuilt in the new pattern (step 3), so testers and experts review the new form; **E7, E9 and E10** as the expansions land.
