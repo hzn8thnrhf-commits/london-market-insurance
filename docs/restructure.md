@@ -1,6 +1,6 @@
 # The Slip, restructured: a field guide to how an MGA works
 
-Status: two pilot chapters built and live, with the reference shelf, scenario checks and spaced review added after the review of 7 December 2026 (section 9). The remaining parts are still to build.
+Status: built, December 2026. Start here, Parts 1 to 8 (30 chapters) and a reference shelf of 12 topics, composed from the original course and new material. Section 10 records what was built and how it differs from this plan.
 
 ## 1. Who this is for
 
@@ -76,7 +76,7 @@ The current course is arranged like a syllabus: in the order you would be examin
 
 Each chapter is tagged with the teams it helps you talk to: **UW** underwriters, **EM** exposure management, **C&R** capital and reserving, **FP&A**, **GOV** underwriting governance, **CAP** investors and capital providers.
 
-### Start here: how an MGA works, and your panel *(piloted: two chapters built)*
+### Start here: how an MGA works, and your panel
 **S.1 How an MGA works.** An interactive map of the business: who the teams are, what each owns, what it needs from the others, and what flows between them (risk, money, data and decisions). Also the year month by month and the "five numbers everyone argues about": premium, loss ratio, costs, capital and return. Every later chapter links back to this map. *All teams.*
 
 **S.2 Your panel.** The four sources of capacity behind the binders: a company market with a right of first refusal on every risk, two Lloyd's syndicates and a Lloyd's consortium. How a consortium works and who acts for it; what first refusal means and the selection risk it creates for the rest of the panel; which carrier's limit stops the panel first; why separate binders give separate results and profit commission. *CAP, GOV, EM, FP&A.* Part 8.1 goes deeper (allocation rules, records, losing a carrier).
@@ -108,7 +108,7 @@ Real losses to use, each to be checked against a primary source before it goes i
 3.2 **Catastrophe models and what their outputs mean.** Event loss tables; average annual loss; occurrence and aggregate exceedance; return-period losses; tail measures; model versions and model change; non-modelled perils; exposure data quality. *EM, C&R, CAP.*
 3.3 **Disaster scenarios and limits across a panel.** Lloyd's realistic disaster scenarios and carriers' own; each carrier's limits; why the tightest limit governs a panel; projecting usage. *EM, GOV, CAP.*
 
-### Part 4. Reinsurance and portfolio management
+### Part 4. Reinsurance and the portfolio
 4.1 **Reinsurance: how carriers protect the book.** Quota share, surplus, excess of loss and catastrophe cover; gross and net; reinstatements; ceding commission; what fronted capacity depends on. *C&R, CAP, EM.*
 4.2 **Portfolio management.** Results by segment and underwriting year; price adequacy against growth; steering the mix; the portfolio dashboard and its KPIs. *UW, FP&A, CAP.*
 
@@ -117,7 +117,7 @@ Real losses to use, each to be checked against a primary source before it goes i
 5.2 **Reserving: from paid to ultimate.** Paid, incurred, IBNR and ultimate; development triangles and the chain ladder worked by hand; the Bornhuetter-Ferguson idea; booked against best estimate; prior-year movements. *C&R, FP&A, CAP.*
 5.3 **Which year? Underwriting, accident and calendar years.** Why the same book shows different loss ratios to different teams; years of account and reinsurance to close; how to reconcile the views. *C&R, FP&A, UW.*
 
-### Part 6. Capital: talking to the capital team and capital providers
+### Part 6. Appetite and capital: talking to the capital team and capital providers
 6.1 **Risk appetite.** Capacity, appetite, tolerance and limits; three lines of defence; early warning; breaches. *C&R, GOV, CAP.*
 6.2 **Capital: why, and how much.** What capital absorbs; the 1-in-200, one-year standard; Value at Risk and Tail Value at Risk; regulatory, economic and rating agency capital; capital at Lloyd's; why carriers' strength matters to the MGA. *C&R, CAP.*
 6.3 **Capital allocation and return on capital.** Diversification; allocation methods; the cost of capital; leverage; how much capital an MGA's book consumes at each carrier, and the return it earns; one return formula used throughout. *C&R, CAP, FP&A.*
@@ -129,7 +129,7 @@ Real losses to use, each to be checked against a primary source before it goes i
 7.3 **MGA finance and binder economics.** Commission income and what is paid to brokers; profit commission, sliding scales and deficits carried forward; when profit commission is recognised and becomes cash; premium and claims cash flows, trust accounts and risk transfer; settlement with carriers; premium taxes; the MGA's own P&L. *FP&A, CAP, C&R.*
 7.4 **Monitoring, reforecasting and remediation.** Plan against actual; variance commentary; management information to carriers; reforecasts; the cost of remediation. *FP&A, UW, CAP.*
 
-### Part 8. Governance and the panel: talking to underwriting governance and carriers
+### Part 8. Governance and the carriers: talking to underwriting governance and carriers
 8.1 **Capacity structures and running a panel.** Panels, splits by segment or layer, fronting; recording carrier shares; fair allocation; resilience to losing a carrier. *CAP, GOV, FP&A.*
 8.2 **Delegated authority governance.** Binder scope and authorities; referrals; peer review; breach management; bordereaux; audits; Lloyd's coverholder standards. *GOV, CAP.*
 8.3 **Regulation and conduct for an MGA.** The FCA and Lloyd's; the Senior Managers regime; product governance and fair value; the Consumer Duty; client money. *GOV.*
@@ -137,7 +137,7 @@ Real losses to use, each to be checked against a primary source before it goes i
 8.5 **Renewal, growth and run-off.** *CAP, FP&A.*
 
 ### Reference shelf
-Kept in full and searchable, but outside the main path: contract formation; interpretation of contracts and third-party rights; consumer law; complaints and the compensation scheme; signing down and the Market Reform Contract; market associations; the Corporate Governance Code, Brexit and market modernisation; the tests of insurability.
+Kept in full, but outside the main path: risk and insurability; how a contract is made and ends; wordings, third parties and interpretation; consumers, complaints and compensation; how a risk is placed on a slip; brokers, agents and their duties; distribution channels; London’s institutions; marine, aviation and non-marine; quota share and surplus worked; solvency; and averages, probability and return periods. (Regulation since the UK left the EU moved into 8.3.)
 
 ## 4. How each chapter will work
 
@@ -158,19 +158,15 @@ Tone: rigorous and precise, written for an experienced finance professional who 
 
 ## 5. The running case
 
-One fictional MGA, **Larkspur Specialty**, followed through every chapter. It is shaped like the reader's own: it writes the same fifteen classes in the six families above, and its panel is the same four sources of capacity: a company market with a right of first refusal on every risk, Syndicate A and Syndicate B at Lloyd's, and a Lloyd's consortium. The pilot chapter S.2 already uses this panel. Shares, limits and commission rates are invented and stay consistent from chapter to chapter.
+*As built:* the case is the reader’s own kind of MGA, called “your MGA”, not a fictional name. It writes the same fifteen classes in the six families above, and its panel is the same four sources of capacity: a company market with a right of first refusal (30% of premium in the models), Syndicate A and Syndicate B at Lloyd’s, and a Lloyd’s consortium. The panel is introduced in S.2 and returns where it matters:
 
-The case runs through a whole year:
-1. Larkspur's plan, and how each carrier's plan (including the syndicates' Lloyd's business plans) sees it.
-2. The 1 January property treaty and retro renewal: rate change, and how much of it is risk-adjusted.
-3. Exposure: a Gulf of Mexico windstorm across property, energy and marine against each carrier's limit; country limits for political risks and credit; a cyber scenario.
-4. The carriers' own reinsurance, and what it means for the capacity they can give.
-5. The year's losses: a hurricane, a large satellite or aviation loss, and a credit loss that develops slowly with recoveries.
-6. Reserving the year, family by family.
-7. The capital the book consumes at each carrier, and the return it earns.
-8. Profit commission, binder by binder.
-9. An audit finding: first-refusal elections recorded after binding.
-10. The renewal negotiation with each of the four carriers.
+1. Each carrier’s scenario limit and the model change that takes Syndicate B to 97% of its limit (3.2), and projecting usage through the year (3.3).
+2. The capital your book uses at each carrier, and the return it earns there (6.3).
+3. The MGA’s budget built carrier by carrier, with the scenario of losing Syndicate B (7.1).
+4. Settling with each carrier, a cash call after a large claim, and a mid-year change of shares (8.1).
+5. An audit finding and a breach of authority (8.2), and the run-off of one of Syndicate B’s binders (8.5).
+
+Shares, limits and commission rates are invented to teach. Each model states its own figures, since a binder’s shares can differ from the panel’s overall split.
 
 ## 6. Tools that sit outside the chapters
 
@@ -228,3 +224,17 @@ The reader is an experienced finance professional (seven years, from investment 
 **Dropped:** banking comparisons for every concept, a companion Excel workbook, cutting the course to ten chapters, and a 90-day plan.
 
 **Open:** confirm what "structured products" means at the reader's MGA (the class card assumes credit and political risk cover for lenders).
+
+## 10. As built, December 2026
+
+**How it is built.** The original 29 chapters and the two Start here chapters are kept as a step library (`js/chapters/`). Each course chapter is declared in a part file (`js/course/`) and composed when the app starts: library steps borrowed by heading, new steps written for the chapter, and the shared opening and closing from section 4. Every step has a lasting key, so saved answers and review cards survive the course being rearranged; progress saved by the earlier version carries over (positions within chapters restart).
+
+**What was added.** About 40 new steps where the library had nothing: where accumulation hides by class family; the event loss table; occurrence against aggregate years; tail measures; model change across a panel; projecting scenario usage; reinstatements; ceding commission and the net result; what fronted capacity depends on; the portfolio dashboard; claims authority and TPAs; the chain ladder by hand; Bornhuetter–Ferguson; booked against best estimate; three ways to date a loss and reconciling the three years; the MGA’s own appetite; the capital your book uses at each carrier and one return formula; how capacity is priced and why it leaves; the MGA budget; paid, incurred, ultimate and booked; when profit commission is recognised; how the money moves; variance commentary; settling with each carrier; referrals and breaches; audit findings; and run-off economics. Each chapter has dated, sourced real cases (28 in all), 75 scenario checks and 86 questions to ask.
+
+**Differences from the plan.**
+- Part 4 has two chapters (reinsurance; reading and steering the portfolio). Part 6 opens with risk appetite, so it is called “Appetite and capital”.
+- The running case is “your MGA” rather than a named fictional firm (section 5).
+- The reference shelf has 12 topics, grouped as law and the contract, the market, and the numbers. Two library steps are not used, because the main path covers them: individual accountability (8.3 covers the Senior Managers regime) and complaints in claims (the shelf’s complaints topic covers it).
+- Checks on the shelf do not enter the daily review.
+
+**Tested.** Every step of every chapter and topic, with every control setting, at 390×844, 466×678, 890×626 and 1180×820, in light and dark mode: no script errors, no missing or invalid figures, nothing wider than its page. Progress saved by the earlier version was loaded into the new one and every saved answer found its step.
