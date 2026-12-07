@@ -143,7 +143,7 @@ Kept in full and searchable, but outside the main path: contract formation; inte
 
 Every chapter keeps the short step format and ends with a set of practical tools:
 
-1. **In one minute**: what it is, and why finance should care.
+1. **In one minute**: what it is, and why finance should care, with an analogy (from finance where possible) wherever one makes the mechanism click.
 2. **How it works**: the mechanics, with worked numbers and the formula shown.
 3. **In the numbers**: which KPIs, P&L lines or balance sheet items move, and in which direction.
 4. **Connections**: what this team needs from the others, what it gives them, and "if this changes, that moves".

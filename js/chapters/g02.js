@@ -84,7 +84,7 @@
             ["Nothing until the lead pays", "Each member pays its own share."]
           ],
           a: 1,
-          why: "Each syndicate is liable only for its own share. So each member also watches its own share of the exposure and results, not just the consortium’s totals, and may ask the MGA for figures cut its way."
+          why: "Each syndicate is liable only for its own share. So each member also watches its own share of the exposure and results, not just the consortium’s totals, and may ask the MGA for figures cut its way. It is like friends splitting a bill in agreed shares: each pays their own part, and nobody has to cover a friend who cannot pay."
         }
       },
       {
@@ -127,7 +127,7 @@
         goal: {
           say: "Find how selective the company market must be before the rest of the panel’s expected loss ratio passes its 65% break-even.",
           test: (v) => v.sel === 90,
-          done: "Ninety per cent. Nobody’s underwriting changed, and the whole book still averages 60%: selection moves results between carriers, it does not create or destroy them. But it can push the syndicates past break-even, and they will see it in their own numbers before anyone tells them."
+          done: "Ninety per cent. Nobody’s underwriting changed, and the whole book still averages 60%: selection moves results between carriers, it does not create or destroy them. But it can push the syndicates past break-even, and they will see it in their own numbers before anyone tells them. Picture a platter passed round a table: whoever chooses first does not change what is on it, only what is left for everyone else."
         },
         live: (v) => { const r = pick(v); return `Rest of the panel = (60% − 30% × ${pct(r.co, 1)}) ÷ 70% = **${pct(r.rest, 1)}**.`; }
       },
@@ -168,7 +168,7 @@
         goal: {
           say: "Find the company market share that lets the panel write the most to Country X on this split.",
           test: (v) => v.c === 40,
-          done: "40%. The company market’s £40m and Syndicate B’s £20m then fill at the same moment, at £100m in total. Elect more and the company market’s limit stops you sooner; elect less and Syndicate B’s does. Whether others may take up a full carrier’s share is for the agreements to say."
+          done: "40%. The company market’s £40m and Syndicate B’s £20m then fill at the same moment, at £100m in total. Elect more and the company market’s limit stops you sooner; elect less and Syndicate B’s does. Like a convoy that sails at the speed of its slowest ship, the panel writes only as much as its tightest limit allows. Whether others may take up a full carrier’s share is for the agreements to say."
         },
         live: (v) => {
           const u = use(v), over = LIM.filter(([, l], i) => u.used[i] > l + 1e-9).map(([n]) => n);
@@ -211,7 +211,7 @@
             ["To reduce brokerage.", "Brokerage is unaffected."]
           ],
           a: 0,
-          why: "Grouping aligns the MGA with the carrier’s whole result. For FP&A it changes what can be accrued; for capital and reserving it changes which ultimate loss ratios matter; for the capacity provider it is protection against paying for profits in one class while losing in another."
+          why: "Grouping aligns the MGA with the carrier’s whole result. For FP&A it changes what can be accrued; for capital and reserving it changes which ultimate loss ratios matter; for the capacity provider it is protection against paying for profits in one class while losing in another. It is the difference between paying bonuses team by team and paying on the firm’s whole result: team by team, a good team is paid even in a year the firm loses money."
         }
       },
       {

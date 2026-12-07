@@ -154,7 +154,7 @@
             ["The broker’s.", "The broker is the cedant’s agent and bears none of the risk."]
           ],
           a: 1,
-          why: "The decision was yours; the loss is theirs. That separation is why capacity providers care so much about how the MGA underwrites, and why so much of the MGA’s work is showing them."
+          why: "The decision was yours; the loss is theirs. That separation is why capacity providers care so much about how the MGA underwrites, and why so much of the MGA’s work is showing them. Think of a letting agent who picks tenants for several landlords: the agent chooses, the landlords bear the damage, so they watch the agent’s choices closely."
         }
       },
       {
@@ -178,7 +178,7 @@
             ["It does not need to.", "Then it cannot see its real accumulation."]
           ],
           a: 0,
-          why: "A retro book can be exposed to one event several times over, through cedants that reinsure one another. Much of exposure management for retro is finding those overlapping routes before the event does."
+          why: "A retro book can be exposed to one event several times over, through cedants that reinsure one another. Much of exposure management for retro is finding those overlapping routes before the event does. It is like owning several funds that all hold the same share: one bad result reaches you through each of them, and you see the total only by looking through the funds."
         }
       },
       {
@@ -217,7 +217,7 @@
             ["Monthly, as premium is earned.", "That is how earned premium works, not profit commission."]
           ],
           a: 1,
-          why: "The timing is set in each agreement. Until then, FP&A must judge how much, if any, to recognise, using reserving’s view of the ultimate loss ratio. A reserve movement years later can still change it."
+          why: "The timing is set in each agreement. Until then, FP&A must judge how much, if any, to recognise, using reserving’s view of the ultimate loss ratio. A reserve movement years later can still change it. Think of it as an earn-out: the payment depends on results known only years later, so the books carry an estimate that is remeasured as they develop."
         }
       },
       {
